@@ -1,0 +1,21 @@
+{
+  "name": "tasks-api-day29",
+  "version": "1.0.0",
+  "description": "Week 7 Day 29 — Express REST API lab",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "node --watch app.js"
+  },
+  "keywords": [
+    "express",
+    "rest",
+    "api"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "express": "^4.21.2",
+    "mongoose": "^9.7.0"
+  }
+}
